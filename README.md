@@ -3,8 +3,10 @@
 <img src="logo" width="88" alt="DW logo">
 
 # DramaWare
-
 **A quality scripthub!**
+```lua
+loadstring(game:HttpGet("https://github.com/kobidelrey/trd/raw/refs/heads/main/loader.luau"))()
+```
 
 <p>
   <a href="#games">Games</a> ·
