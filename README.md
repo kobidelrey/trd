@@ -23,7 +23,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/kobidelrey/trd/main/D
 ```
 - Murderer Mystery 2 (autofarm)
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/kobidelrey/trd/refs/heads/main/henrihogger.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kobidelrey/trd/refs/heads/main/mm2.lua"))()
 ```
 ## Features
 - will be redone when DW:TRD revamp is out!
