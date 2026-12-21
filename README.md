@@ -4,15 +4,15 @@
 
 # DramaWare
 **A quality scripthub!**
-```lua
-loadstring(game:HttpGet("https://github.com/kobidelrey/trd/raw/refs/heads/main/loader.luau"))()
-```
-
 <p>
   <a href="#games">Games</a> ·
   <a href="#features">Features</a> ·
   <a href="https://discord.gg/dramaware">Discord Server</a>
 </p>
+
+```lua
+loadstring(game:HttpGet("https://github.com/kobidelrey/trd/raw/refs/heads/main/loader.luau"))()
+```
 
 </div>
 
