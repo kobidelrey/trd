@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo" width="88" alt="DW logo">
+<img src="logo.png" width="88" alt="DW logo">
 
 # DramaWare
 **A quality scripthub!**
