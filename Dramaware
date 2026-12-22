@@ -1,0 +1,2 @@
+if setclipboard then setclipboard("discord.gg/dramaware") end
+game.Players.LocalPlayers:Kick("DramaWare\nCurrently offline, join discord.gg/dramaware for updates!")
