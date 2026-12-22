@@ -37,8 +37,8 @@ if setclipboard then setclipboard("discord.gg/dramaware") end
 
 local DW_games = {
     [4889315193] = "trd-lobby", -- TRD: Lobby
-    [80882769284578] = "https://raw.githubusercontent.com/kobidelrey/trd/main/Dramaware", -- TRD: Game/Camp
-    [80469437126309] = "https://github.com/kobidelrey/trd/raw/refs/heads/main/mm2.lua", -- MM2
+    [80882769284578] = "https://github.com/kobidelrey/trd/raw/refs/heads/main/games/total_roblox_drama.lua", -- TRD: Game/Camp
+    [80469437126309] = "https://github.com/kobidelrey/trd/raw/refs/heads/main/games/murderer_mystery_2.lua", -- MM2
 }
 
 local art = table.concat({
