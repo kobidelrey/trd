@@ -1,1 +1,1 @@
--- down while i rewrite it to accomodate for TRD going paid!
+game.Players.LocalPlayer:Kick("NOT FUCKING OUT YET YOU MONGY PIECE OF SHIT.\n.gg/dramaware")
