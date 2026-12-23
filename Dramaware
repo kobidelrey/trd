@@ -1,2 +1,2 @@
 if setclipboard then setclipboard("discord.gg/dramaware") end
-game.Players.LocalPlayers:Kick("DramaWare\nCurrently offline, join discord.gg/dramaware for updates!")
+game.Players.LocalPlayer:Kick("MESSAGE FROM MAMA IRIB:\nkobi is currently redoing the script because mojo's claude\n agent revamped the game, also, we're going paid! join .gg/dramaware for updates")
