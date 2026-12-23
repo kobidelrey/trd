@@ -18,12 +18,4 @@ loadstring(game:HttpGet("https://github.com/kobidelrey/trd/raw/refs/heads/main/l
 
 ## Games
 - Total Roblox Drama
-```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/kobidelrey/trd/main/Dramaware"))()
-```
-- Murderer Mystery 2 (autofarm)
-```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/kobidelrey/trd/refs/heads/main/mm2.lua"))()
-```
-## Features
-- will be redone when DW:TRD revamp is out!
+- MM2 (autofarm!!)
