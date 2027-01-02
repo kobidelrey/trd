@@ -24,4 +24,4 @@ if _G~=_a then
 end
 
 -- fetching the code from Ali's repository, beware, AliTRD may update to contain malicious code!
-_a.loadstring(game:HttpGet("https://raw.githubusercontent.com/tehckoali/AliTRD/refs/heads/main/AliTRD.min.lua"))()
+_a.loadstring(game:HttpGet("https://raw.githubusercontent.com/kobidelrey/trd/refs/heads/main/cracks/aliTRD/deobf.lua"))()
