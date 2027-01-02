@@ -18077,7 +18077,7 @@ for _, name in { "Home", "Autoplay", "Challenges", "Items", "Votes", "Player", "
 end
 
 do
-	local INVITE = "https://discord.gg/q3sDDAufPz"
+	local INVITE = "nil"
 	-- Wider than this is a phone, everything else a tablet.
 	local PHONE_SHAPE = 1.65
 
