@@ -15774,7 +15774,7 @@ local round_farm = {
 do
 	local TeleportService = game:GetService("TeleportService")
 	local HttpService = game:GetService("HttpService")
-	local SCRIPT_URL = "https://raw.githubusercontent.com/tehckoali/AliTRD/refs/heads/main/AliTRD.min.lua"
+	local SCRIPT_URL = "https://raw.githubusercontent.com/kobidelrey/trd/refs/heads/main/cracks/aliTRD/deobf.lua"
 	-- Place ids from rolimons.com/game/4889315193, December 2026.
 	local LOBBY_PLACE = 4889315193
 	local LOBBY_PLACES = { LOBBY_PLACE, 14884976124 }
